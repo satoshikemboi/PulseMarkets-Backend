@@ -1,24 +1,24 @@
 
-# 🏛 PulseMarkets Backend
+# PulseMarkets Backend
 
 This is the backend for a decentralized prediction marketplace, inspired by platforms like **Polymarket**.  
 It handles user management, market creation, betting, transactions, and communication with deployed **Solidity smart contracts** on the blockchain.  
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
-- **Node.js** – runtime environment
-- **Express.js** – web server and routing
-- **Prisma ORM** – database access and schema management
-- **PostgreSQL (or MySQL)** – relational database
-- **Ethers.js** – blockchain interactions (contracts, transactions, event listeners)
-- **Solidity** – smart contracts
-- **Hardhat** – contract compilation, deployment, and testing
+- **Node.js**  runtime environment
+- **Express.js**  web server and routing
+- **Prisma ORM**  database access and schema management
+- **PostgreSQL**  relational database
+- **Ethers.js**  blockchain interactions (contracts, transactions, event listeners)
+- **Solidity** smart contracts
+- **Hardhat** contract compilation, deployment, and testing
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 .
 ├── config/ # Database & environment configuration
